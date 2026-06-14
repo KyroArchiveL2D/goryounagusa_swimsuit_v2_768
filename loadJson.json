@@ -1,0 +1,122 @@
+{
+  "SettingModel": {
+    "version": 5,
+    "skel": "CH0303_home.skel",
+    "atlas": "CH0303_home.atlas",
+    "eyeTouch": "Touch_Me",
+    "idol": "Idle_01",
+    "x": 677,
+    "y": 817,
+    "scale": 0.45,
+    "angle": 0,
+    "bgmVolume": 0.1,
+    "talkVolume": 0.5,
+    "showTouch": false,
+    "panelDisplay": false,
+    "showTalkDialog": true,
+    "textX": 400,
+    "textY": 440,
+    "textSize": 20,
+    "autoTalk": 0,
+    "resolution": "2k",
+    "startAnimation": "Start_Idle_01",
+    "startScene": true,
+    "language": "Bahasa Indonesia"
+  },
+  "EventInfos" : [
+    {"BoneName": "spine_03", "Width": 1500, "Height": 800, "Animations":
+    ["Talk_01_M","Talk_02_M","Talk_03_M","Talk_04_M","Talk_05_M", "Talk_06_M"],
+	"AnimationIndex": 10, "TextIndex":  0, "ClickType" : "pointerdown", "EmptyAnimation": true},
+
+    {"BoneName": "bone12", "Width": 800, "Height": 500, "Animations":
+	["Pat_01_M"], 
+	"AnimationIndex": 20, "TextIndex":  0, "ClickType" :  "pointerdown", "EmptyAnimation": false}
+	
+  ],
+  "AnimationsTexts" : {
+    "中文": {
+      "sound/CH0303_MemorialLobby_1_1": "一开始就按这个作战计划来吧。",
+      "sound/CH0303_MemorialLobby_1_2": "既然是老师说的……不过，这个有点……。",
+      "sound/CH0303_MemorialLobby_2_1": "……老师？我的手势，你有好好在看吗？",
+      "sound/CH0303_MemorialLobby_2_2": "一开始就东张西望，可真不像你哦。",
+      "sound/CH0303_MemorialLobby_2_3": "你到底在看什么……。",
+      "sound/CH0303_MemorialLobby_3_1": "啊……这样啊。对不起。",
+      "sound/CH0303_MemorialLobby_3_2": "反而没法集中精神了呢。因为我……是个神秘的美少女嘛。",
+      "sound/CH0303_MemorialLobby_4_1": "沙滩排球就是像这样打手势的……。",
+      "sound/CH0303_MemorialLobby_4_2": "现在改变打法会不会比较好？",
+      "sound/CH0303_MemorialLobby_5": "……不行吗，果然太晚了啊。",
+      "sound/CH0303_MemorialLobby_6_1": "就这样继续吧，老师。",
+      "sound/CH0303_MemorialLobby_6_2": "我们的话……没问题的。"
+    },
+    "日本語": {
+      "sound/CH0303_MemorialLobby_1_1": "最初はこの作戦でいこう。",
+      "sound/CH0303_MemorialLobby_1_2": "先生がいうのなら……だが、これは少し……。",
+      "sound/CH0303_MemorialLobby_2_1": "……先生？私のサイン、ちゃんと見てる？",
+      "sound/CH0303_MemorialLobby_2_2": "最初からよそ見をするなんて、らしくないね。",
+      "sound/CH0303_MemorialLobby_2_3": "一体何を見て……。",
+      "sound/CH0303_MemorialLobby_3_1": "あ……そっか。ごめんなさい。",
+      "sound/CH0303_MemorialLobby_3_2": "逆に集中できないよね。私が……ミステリアスな美少女だから。",
+      "sound/CH0303_MemorialLobby_4_1": "ビーチバレーはこうやってサインを出すんだけど……。",
+      "sound/CH0303_MemorialLobby_4_2": "今からでも、やり方を変えたほうがいいかな？",
+      "sound/CH0303_MemorialLobby_5": "……ダメか、流石に遅いよね。",
+      "sound/CH0303_MemorialLobby_6_1": "このままいこう、先生。",
+      "sound/CH0303_MemorialLobby_6_2": "私たちなら……大丈夫。"
+    },
+    "English": {
+      "sound/CH0303_MemorialLobby_1_1": "Let's start with this strategy.",
+      "sound/CH0303_MemorialLobby_1_2": "If you say so, Sensei... But, this is a bit...",
+      "sound/CH0303_MemorialLobby_2_1": "...Sensei? Are you watching my signs properly?",
+      "sound/CH0303_MemorialLobby_2_2": "Looking away right from the start... That's not like you.",
+      "sound/CH0303_MemorialLobby_2_3": "What are you even looking at...?",
+      "sound/CH0303_MemorialLobby_3_1": "Ah... I see. I'm sorry.",
+      "sound/CH0303_MemorialLobby_3_2": "Actually, I can't concentrate either. Because I'm... a mysterious beauty.",
+      "sound/CH0303_MemorialLobby_4_1": "In beach volleyball, we use signs like this...",
+      "sound/CH0303_MemorialLobby_4_2": "Should we change our approach even now?",
+      "sound/CH0303_MemorialLobby_5": "...No good, huh. It's too late, as expected.",
+      "sound/CH0303_MemorialLobby_6_1": "Let's keep going like this, Sensei.",
+      "sound/CH0303_MemorialLobby_6_2": "We... will be fine."
+    },
+    "Tiếng Việt": {
+      "sound/CH0303_MemorialLobby_1_1": "Đầu tiên cứ theo chiến thuật này đi.",
+      "sound/CH0303_MemorialLobby_1_2": "Nếu Sensei đã nói vậy... nhưng mà, cái này hơi...",
+      "sound/CH0303_MemorialLobby_2_1": "...Sensei? Thầy có đang nhìn ký hiệu của em không đấy?",
+      "sound/CH0303_MemorialLobby_2_2": "Ngay từ đầu đã nhìn lung tung, không giống Sensei chút nào.",
+      "sound/CH0303_MemorialLobby_2_3": "Rốt cuộc là thầy đang nhìn gì thế...?",
+      "sound/CH0303_MemorialLobby_3_1": "A... ra là vậy. Em xin lỗi.",
+      "sound/CH0303_MemorialLobby_3_2": "Ngược lại, em cũng không tập trung được. Vì em... là một mỹ thiếu nữ bí ẩn mà.",
+      "sound/CH0303_MemorialLobby_4_1": "Bóng chuyền bãi biển thì ra ký hiệu như thế này...",
+      "sound/CH0303_MemorialLobby_4_2": "Bây giờ đổi cách chơi có tốt hơn không nhỉ?",
+      "sound/CH0303_MemorialLobby_5": "...Không được sao. Quả nhiên là muộn thật rồi.",
+      "sound/CH0303_MemorialLobby_6_1": "Cứ tiếp tục như vậy đi, Sensei.",
+      "sound/CH0303_MemorialLobby_6_2": "Chúng ta... sẽ ổn thôi."
+    },
+    "Русский": {
+      "sound/CH0303_MemorialLobby_1_1": "Сначала используем эту тактику.",
+      "sound/CH0303_MemorialLobby_1_2": "Раз Сэнсэй так говорит... но это немного...",
+      "sound/CH0303_MemorialLobby_2_1": "...Сэнсэй? Ты ведь смотришь на мои знаки?",
+      "sound/CH0303_MemorialLobby_2_2": "Отвлекаться с самого начала... это на тебя не похоже.",
+      "sound/CH0303_MemorialLobby_2_3": "На что это ты вообще смотришь...?",
+      "sound/CH0303_MemorialLobby_3_1": "А... вот оно что. Извини.",
+      "sound/CH0303_MemorialLobby_3_2": "Наоборот, не могу сосредоточиться. Потому что я... загадочная красавица.",
+      "sound/CH0303_MemorialLobby_4_1": "В пляжном волейболе мы подаём знаки вот так...",
+      "sound/CH0303_MemorialLobby_4_2": "Может, уже сейчас изменить подход?",
+      "sound/CH0303_MemorialLobby_5": "...Не получается, да. Как и ожидалось, уже поздно.",
+      "sound/CH0303_MemorialLobby_6_1": "Продолжим так, Сэнсэй.",
+      "sound/CH0303_MemorialLobby_6_2": "Мы... справимся."
+    },
+    "Bahasa Indonesia": {
+      "sound/CH0303_MemorialLobby_1_1": "Mulai dari rencana yang ini dulu aja.",
+      "sound/CH0303_MemorialLobby_1_2": "Kalau kata Sensei sih... tapi ini agak...",
+      "sound/CH0303_MemorialLobby_2_1": "...Sensei? Isyarat tanganku beneran kamu perhatiin, kan?",
+      "sound/CH0303_MemorialLobby_2_2": "Baru mulai udah meleng aja, bukan kamu banget deh.",
+      "sound/CH0303_MemorialLobby_2_3": "Sebenarnya kamu lagi ngeliatin apa sih...?",
+      "sound/CH0303_MemorialLobby_3_1": "Ah... gitu ya. Maaf ya.",
+      "sound/CH0303_MemorialLobby_3_2": "Malah bikin nggak bisa fokus ya. Soalnya aku kan... cewek cantik yang misterius.",
+      "sound/CH0303_MemorialLobby_4_1": "Voli pantai tuh cara ngasih isyarat tangannya kayak gini...",
+      "sound/CH0303_MemorialLobby_4_2": "Apa dari sekarang mending kita ganti cara mainnya?",
+      "sound/CH0303_MemorialLobby_5": "...Nggak bisa ya. Emang udah telat sih.",
+      "sound/CH0303_MemorialLobby_6_1": "Lanjut kayak gini aja, Sensei.",
+      "sound/CH0303_MemorialLobby_6_2": "Kalau kita... pasti aman kok."
+    }
+  }
+}
